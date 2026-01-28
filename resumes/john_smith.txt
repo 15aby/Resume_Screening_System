@@ -1,0 +1,28 @@
+John Smith
+Software Engineer
+
+Contact: john.smith@email.com | (555) 123-4567
+
+EXPERIENCE:
+Senior Python Developer at TechCorp (2020-2024)
+- Developed machine learning models using scikit-learn and pandas
+- Built data analysis pipelines processing 1M+ records daily
+- Implemented predictive analytics solutions using Python
+- Led team of 3 developers on ML projects
+
+Data Scientist at DataInc (2018-2020)
+- Created recommendation systems using collaborative filtering
+- Performed statistical analysis on large datasets
+- Used NumPy, pandas, and matplotlib for data visualization
+- Developed automated reporting tools in Python
+
+SKILLS:
+- Programming: Python, SQL, R
+- Machine Learning: scikit-learn, TensorFlow, PyTorch
+- Data Analysis: pandas, NumPy, matplotlib, seaborn
+- Databases: PostgreSQL, MongoDB
+- Tools: Git, Docker, Jupyter
+
+EDUCATION:
+M.S. Computer Science, Stanford University (2018)
+B.S. Mathematics, UC Berkeley (2016)

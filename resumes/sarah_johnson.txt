@@ -1,0 +1,27 @@
+Sarah Johnson
+Full Stack Developer
+
+Contact: sarah.j@email.com | (555) 987-6543
+
+EXPERIENCE:
+Full Stack Developer at WebSolutions (2021-2024)
+- Built web applications using Python Flask and Django
+- Developed REST APIs and database integrations
+- Used pandas for data processing in web applications
+- Implemented user authentication and security features
+
+Junior Developer at StartupXYZ (2019-2021)
+- Created responsive web interfaces using HTML, CSS, JavaScript
+- Worked with Python for backend development
+- Basic experience with data visualization using matplotlib
+- Collaborated with design team on UI/UX improvements
+
+SKILLS:
+- Programming: Python, JavaScript, HTML, CSS
+- Frameworks: Django, Flask, React
+- Databases: MySQL, SQLite
+- Tools: Git, VS Code, Postman
+- Some experience with pandas and data processing
+
+EDUCATION:
+B.S. Computer Science, UCLA (2019)

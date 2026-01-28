@@ -1,0 +1,34 @@
+Dr. Emily Rodriguez
+Machine Learning Engineer
+
+Contact: emily.rodriguez@email.com | (555) 234-5678
+
+EXPERIENCE:
+Senior ML Engineer at AI Innovations (2022-2024)
+- Designed and deployed machine learning models using scikit-learn, TensorFlow
+- Extensive experience with pandas for data preprocessing and analysis
+- Built recommendation systems and predictive models
+- Optimized model performance and conducted A/B testing
+- Python expert with 6+ years experience
+
+Data Scientist at Analytics Pro (2020-2022)
+- Developed statistical models for business intelligence
+- Used pandas, NumPy, and scikit-learn for data analysis
+- Created automated ML pipelines using Python
+- Presented findings to executive leadership
+
+Research Scientist at University Lab (2018-2020)
+- Published 8 papers on machine learning algorithms
+- Implemented novel algorithms in Python
+- Extensive experience with data analysis and statistical modeling
+
+SKILLS:
+- Programming: Python (expert), R, SQL
+- Machine Learning: scikit-learn, TensorFlow, PyTorch, XGBoost
+- Data Analysis: pandas, NumPy, matplotlib, seaborn, Jupyter
+- Statistics: hypothesis testing, regression, time series analysis
+- Cloud: AWS, Google Cloud Platform
+
+EDUCATION:
+Ph.D. Machine Learning, MIT (2018)
+M.S. Statistics, Carnegie Mellon (2014)

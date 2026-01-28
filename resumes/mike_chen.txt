@@ -1,0 +1,26 @@
+Mike Chen
+Junior Software Developer
+
+Contact: mike.chen@email.com | (555) 456-7890
+
+EXPERIENCE:
+Junior Developer at LocalTech (2023-2024)
+- Developed simple web applications using PHP and MySQL
+- Basic programming experience in Java and C++
+- Worked on small team projects
+- Learning Python in spare time
+
+Intern at CodeBootcamp (2022-2023)
+- Completed 6-month coding bootcamp
+- Built portfolio projects using various languages
+- Basic understanding of software development lifecycle
+
+SKILLS:
+- Programming: Java, C++, PHP, basic Python
+- Web: HTML, CSS, JavaScript
+- Databases: MySQL
+- Tools: Eclipse, Git
+
+EDUCATION:
+B.A. Business Administration, State University (2022)
+Currently taking online Python courses
